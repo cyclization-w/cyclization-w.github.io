@@ -31,7 +31,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! I'm Tianyi Wang, a fourth-year undergraduate at **Peking University**, majoring in **Biological Sciences** with a focus on **bioinformatics**, alongside a second major in **Economics** at the National School of Development. I am currently a visiting research student in the [Newman Lab](https://newmanlab.stanford.edu/) at **Stanford University**, and an undergraduate researcher in the [Zemin Zhang Lab](http://cancer-pku.cn/) at **Peking University**.
+Hi! I'm Tianyi Wang, a fourth-year undergraduate at **Peking University**, majoring in **Biological Sciences** with a focus on **bioinformatics**, alongside a second major in **Economics** at the National School of Development. I am an undergraduate researcher in the [Zemin Zhang Lab](http://cancer-pku.cn/) at **Peking University**. From 2025 to 2026, I was a visiting research student in the [Newman Lab](https://newmanlab.stanford.edu/) at **Stanford University**.
 
 I use computational and quantitative approaches to understand complex biological systems, working mostly in **single-cell and spatial omics**. My research spans **building spatial-transcriptomics methods and cross-tissue atlases of cancer and metabolic disease**, and designing **AI agents that keep scientific analysis correct and auditable**. I'm especially drawn to **macrophages and innate immunity** — how myeloid cells shape health and disease progression across different tissues, sexes, and disease conditions. My training across biology and bioinformatics pushes me to think about scientific questions from both mechanistic and systems-level perspectives.
 
@@ -44,18 +44,18 @@ I use computational and quantitative approaches to understand complex biological
 - Computational dissection of single-cell & spatial mechanisms in pan-cancer and metabolic disease
 - AI for science — agentic systems for scientific analysis
 
-## Current work
+## Research
 
-- **Newman Lab, Stanford University** — developing and evaluating a de-novo analysis method for spatial transcriptomic data, including the metrics, benchmarking, and datasets used to validate it.
+- **Newman Lab, Stanford University** (2025–2026) — benchmarking a de novo method for microenvironment-induced gene expression in spatial transcriptomics, and a study of how the spatial ecotype composition of primary tumors predicts metastatic recurrence.
 - **Zemin Zhang Lab, Peking University** — cross-tissue single-cell and spatial atlases of MASH (sex/hormone effects across 21 tissues) and the hepatocellular carcinoma microenvironment (Xenium 5k spatial atlas).
-- **Pertura / PerturaBench** (independent, sole author, 2026) — built an execution-grounded authority layer that gates every claim an LLM agent makes in Perturb-seq analysis on verified execution, scope, and dependencies; presented at ICML GenBio (spotlight) and under review at AAAI 2027.
+- **[Pertura](https://cyclization-w.github.io/Pertura/)** (independent, sole author, 2026–present) — a Claude Code plugin for traceable and reliable Perturb-seq screen analysis. Pertura confirms the experimental design with the user, records the code and output of every run, and checks each finding in each guide and against groups of control guides. An earlier version received a Spotlight at the ICML 2026 GenBio workshop. A manuscript is in preparation. See the [website](https://cyclization-w.github.io/Pertura/) and the [code](https://github.com/cyclization-w/Pertura).
 
 See [publications](/publications/) for details.
 
 ## Education
 
 **Peking University** — B.S. in Biological Sciences (bioinformatics focus), 2023–2027<br>
-Second major in Economics, National School of Development · GPA 3.8/4.0
+Second major in Economics, National School of Development · GPA 3.84/4.0
 
 ## Contact
 
